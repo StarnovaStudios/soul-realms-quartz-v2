@@ -1,18 +1,20 @@
-# Quartz v4
+# Soul Realms Quartz
+Welcome to the Soul Realms Quartz Repository! This repository bundles our Wiki - powered by [Quartz](https://quartz.jzhao.xyz/).
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Editing this wiki is recommended to be done via [Obsidian](https://obsidian.md) within the `content` folder - the location of our Markdown Files.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
-Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility and ease-of-use.
+You can learn more about how to Author Content with Quartz [here](https://quartz.jzhao.xyz/authoring-content)
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Scribe Team
+Are you a writer, veteran player, or someone interested in helping build our wiki and world? Consider applying for our **Scribe Team!**
+[Scribe Application Link](https://l.starnova.dev/soulrealms/scribe-applications)
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## How to Contribute
+Thanks for considering contributing to our Wiki! To get started, you'll need to setup your working environment.
 
-## Sponsors
+1) Download [Obsidian](https://obsidian.md), a markdown editing tool that makes it really easy to work with our Wiki
+2) Clone this Repository (`v4` branch is our main)
+3) Open this Repository as a Vault within Obsidian
+4) All content on this wiki is located within the `content` folder as Markdown files. You can learn about Markdown Syntax [here.](https://help.obsidian.md/syntax) You should also follow the Quartz Property Standards for Authoring content located [here](https://quartz.jzhao.xyz/authoring-content)
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+After editing or making the relevant Wiki files you're looking to contribute, simply make a fork and pull request them into this repository! A Scribe Team Member or higher will review it and comment, accept, deny, or request changes on your request!
